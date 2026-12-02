@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"coral":"#f47a6d","surface-raised":"#ffffff","primary-container":"#1557d5","error":"#a52b21","surface-container-high":"#e7e8ef","surface-tint":"#1055d3","primary-fixed":"#dbe1ff","on-tertiary":"#ffffff","on-primary":"#f8fbff","surface":"#ffffff","surface-bright":"#f8f9ff","background":"#f8f9ff","focus":"#b12b58","on-tertiary-fixed":"#241a00","on-surface":"#17213b","tertiary-container":"#cba732","inverse-on-surface":"#eff0f7","secondary-fixed-dim":"#a5d0ba","on-surface-variant":"#434654","on-secondary-container":"#436b58","secondary-fixed":"#c0ecd5","surface-container-highest":"#e1e2e9","on-primary-container":"#d1dbff","secondary":"#3e6654","outline":"#ccd5e8","outline-variant":"#c3c6d6","surface-container-lowest":"#ffffff","on-primary-fixed":"#00184a","on-surface-muted":"#56627a","inverse-primary":"#b3c5ff","on-error":"#ffffff","on-error-container":"#93000a","on-tertiary-fixed-variant":"#574400","on-secondary-fixed-variant":"#264e3d","coral-container":"#ffe2dd","on-tertiary-container":"#4e3d00","inverse-surface":"#2e3036","primary":"#0040aa","tertiary-fixed":"#ffe089","secondary-container":"#beead3","surface-container-low":"#f2f3fa","error-container":"#ffdad6","sky":"#b9ddff","surface-container":"#ecedf4","on-primary-fixed-variant":"#003fa5","surface-dim":"#d8dae0","on-secondary-fixed":"#002115","on-secondary":"#ffffff","tertiary":"#745b00","tertiary-fixed-dim":"#e9c34c","primary-fixed-dim":"#b3c5ff","surface-variant":"#e1e2e9","on-background":"#191c21","primary-strong":"#0b3e9e"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","space-md":"1rem","space-xl":"2.25rem","gutter":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter-mobile":"1rem","margin-mobile":"1rem"},"fontFamily":{"display-hero-mobile":["Plus Jakarta Sans"],"label-nav":["Plus Jakarta Sans"],"title-module":["Plus Jakarta Sans"],"body-intro":["Plus Jakarta Sans"],"body-task":["Plus Jakarta Sans"],"label-badge":["Plus Jakarta Sans"],"headline-card":["Plus Jakarta Sans"],"headline-card-mobile":["Plus Jakarta Sans"],"display-section-mobile":["Plus Jakarta Sans"],"display-section":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"body-base":["Plus Jakarta Sans"],"label-eyebrow":["Plus Jakarta Sans"]},"fontSize":{"display-hero-mobile":["40px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-nav":["14px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"700"}],"title-module":["20px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-intro":["17px",{"lineHeight":"27px","letterSpacing":"0em","fontWeight":"400"}],"body-task":["14px",{"lineHeight":"20px","letterSpacing":"0.005em","fontWeight":"600"}],"label-badge":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"800"}],"headline-card":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-card-mobile":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"700"}],"display-section-mobile":["32px",{"lineHeight":"38px","letterSpacing":"-0.025em","fontWeight":"800"}],"display-section":["48px",{"lineHeight":"52px","letterSpacing":"-0.035em","fontWeight":"800"}],"display-hero":["64px",{"lineHeight":"68px","letterSpacing":"-0.04em","fontWeight":"800"}],"body-base":["15px",{"lineHeight":"23px","letterSpacing":"0em","fontWeight":"400"}],"label-eyebrow":["13px",{"lineHeight":"18px","letterSpacing":"0.12em","fontWeight":"800"}]}}}}</script></head><body class="bg-background font-body-base text-on-surface antialiased min-h-screen flex items-center justify-center p-margin"><main class="w-full max-w-md mx-auto"><div class="flex flex-col w-full">
+<div class="w-full bg-surface-raised rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden transition-all duration-300">
+<div class="absolute -top-16 -right-16 w-48 h-48 bg-primary-fixed/30 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-16 -left-16 w-48 h-48 bg-secondary-container/40 rounded-full blur-3xl pointer-events-none"></div>
+<header class="flex items-center justify-between pb-6 relative z-10">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center shadow-md">
+<svg class="w-5 h-5 text-on-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"></path>
+<path d="M7 12c1.5-2 3.5-3 5-3s3.5 1 5 3"></path>
+<path d="M7 12c1.5 2 3.5 3 5 3s3.5-1 5-3"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-card text-on-surface font-extrabold tracking-tight leading-none text-lg">LifeBalance</span>
+<span class="font-label-eyebrow text-on-surface-muted text-[10px] tracking-wider uppercase mt-0.5">Student Flow</span>
+</div>
+</div>
+<button class="font-label-nav text-on-surface-muted hover:text-primary transition-colors text-xs font-semibold px-3 py-1.5 rounded-full hover:bg-surface-container-low" type="button">
+        Save & exit for later
+      </button>
+</header>
+<div class="py-2 relative z-10">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-eyebrow text-primary font-bold uppercase tracking-wider text-[11px]">Step 3 of 5</span>
+<span class="font-label-badge text-on-surface-muted font-semibold text-xs">Priorities & Habits</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden flex">
+<div class="bg-primary h-full w-3/5 rounded-full transition-all duration-500"></div>
+</div>
+</div>
+<div class="mt-5 mb-6 relative z-10">
+<h1 class="font-headline-card text-on-surface text-xl sm:text-2xl font-bold tracking-tight">
+        What areas do you want to make space for this term?
+      </h1>
+<p class="font-body-base text-on-surface-muted text-sm mt-1.5 leading-relaxed">
+        LifeBalance schedules around your real classes and energy patterns—not arbitrary hustle metrics.
+      </p>
+</div>
+<div class="space-y-2.5 relative z-10" id="category-selector">
+<!-- Item 1: Cobalt -->
+<div class="group cursor-pointer p-3.5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex items-center justify-between shadow-sm relative overflow-hidden" data-selected="true" onclick="toggleCategory(this)">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary rounded-l-2xl"></div>
+<div class="flex items-center gap-3 pl-2 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">auto_stories</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-task text-on-surface font-bold text-sm truncate">Focused Study & Projects</span>
+<span class="font-body-base text-on-surface-muted text-xs truncate">Deep work without late-night cramming</span>
+</div>
+</div>
+<div class="check-box w-6 h-6 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0 ml-2 shadow-sm">
+<span class="material-symbols-outlined text-sm font-bold">check</span>
+</div>
+</div>
+<!-- Item 2: Mint -->
+<div class="group cursor-pointer p-3.5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex items-center justify-between shadow-sm relative overflow-hidden" data-selected="true" onclick="toggleCategory(this)">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary rounded-l-2xl"></div>
+<div class="flex items-center gap-3 pl-2 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">directions_walk</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-task text-on-surface font-bold text-sm truncate">Gentle Movement & Exercise</span>
+<span class="font-body-base text-on-surface-muted text-xs truncate">Campus walks, gym, or yoga 3x/week</span>
+</div>
+</div>
+<div class="check-box w-6 h-6 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0 ml-2 shadow-sm">
+<span class="material-symbols-outlined text-sm font-bold">check</span>
+</div>
+</div>
+<!-- Item 3: Coral -->
+<div class="group cursor-pointer p-3.5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex items-center justify-between shadow-sm relative overflow-hidden" data-selected="true" onclick="toggleCategory(this)">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-coral rounded-l-2xl"></div>
+<div class="flex items-center gap-3 pl-2 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-coral-container text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">restaurant</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-task text-on-surface font-bold text-sm truncate">Regular Meals & Cooking</span>
+<span class="font-body-base text-on-surface-muted text-xs truncate">Consistent lunch breaks & meal prep</span>
+</div>
+</div>
+<div class="check-box w-6 h-6 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0 ml-2 shadow-sm">
+<span class="material-symbols-outlined text-sm font-bold">check</span>
+</div>
+</div>
+<!-- Item 4: Sun -->
+<div class="group cursor-pointer p-3.5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex items-center justify-between shadow-sm relative overflow-hidden" data-selected="true" onclick="toggleCategory(this)">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-tertiary-container rounded-l-2xl"></div>
+<div class="flex items-center gap-3 pl-2 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">spa</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-task text-on-surface font-bold text-sm truncate">Mental Rest & Downtime</span>
+<span class="font-body-base text-on-surface-muted text-xs truncate">Guilt-free relaxation, reading & unplugging</span>
+</div>
+</div>
+<div class="check-box w-6 h-6 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0 ml-2 shadow-sm">
+<span class="material-symbols-outlined text-sm font-bold">check</span>
+</div>
+</div>
+<!-- Item 5: Sky (Unselected) -->
+<div class="group cursor-pointer p-3.5 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 flex items-center justify-between shadow-sm relative overflow-hidden opacity-80 hover:opacity-100" data-selected="false" onclick="toggleCategory(this)">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-sky rounded-l-2xl opacity-40"></div>
+<div class="flex items-center gap-3 pl-2 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">groups</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-task text-on-surface font-semibold text-sm truncate">Social & Extracurriculars</span>
+<span class="font-body-base text-on-surface-muted text-xs truncate">Clubs, friends & campus events</span>
+</div>
+</div>
+<div class="check-box w-6 h-6 rounded-lg bg-surface-container text-transparent flex items-center justify-center shrink-0 ml-2">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+</div>
+</div>
+<!-- Secondary Preferences Section -->
+<div class="mt-6 pt-5 bg-surface-container-low rounded-2xl p-4 space-y-4">
+<div>
+<label class="font-label-badge text-on-surface font-bold uppercase tracking-wider block text-xs mb-2">
+          Typical peak focus hours
+        </label>
+<div class="grid grid-cols-3 gap-1.5 p-1 bg-surface-container rounded-xl text-center" id="peak-hours-group">
+<button class="peak-btn py-2 px-1 text-xs font-label-nav rounded-lg bg-surface-raised text-primary font-bold shadow-sm transition-all duration-150" onclick="selectPeakHour(this)" type="button">
+            Morning<br/><span class="text-[10px] opacity-75 font-normal">8am–12pm</span>
+</button>
+<button class="peak-btn py-2 px-1 text-xs font-label-nav rounded-lg text-on-surface-variant font-medium hover:text-on-surface transition-all duration-150" onclick="selectPeakHour(this)" type="button">
+            Afternoon<br/><span class="text-[10px] opacity-75 font-normal">1pm–5pm</span>
+</button>
+<button class="peak-btn py-2 px-1 text-xs font-label-nav rounded-lg text-on-surface-variant font-medium hover:text-on-surface transition-all duration-150" onclick="selectPeakHour(this)" type="button">
+            Evening<br/><span class="text-[10px] opacity-75 font-normal">6pm–10pm</span>
+</button>
+</div>
+</div>
+<div>
+<label class="font-label-badge text-on-surface font-bold uppercase tracking-wider block text-xs mb-2">
+          When a task doesn't get done
+        </label>
+<div class="space-y-2" id="task-fallback-group">
+<div class="fallback-option cursor-pointer p-3 rounded-xl bg-surface-raised flex items-start gap-2.5 shadow-sm transition-all duration-150 ring-2 ring-primary/20" data-checked="true" onclick="selectFallback(this)">
+<div class="radio-indicator w-4 h-4 rounded-full bg-primary flex items-center justify-center mt-0.5 shrink-0 text-on-primary">
+<span class="w-1.5 h-1.5 bg-surface-raised rounded-full"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-body-task text-on-surface text-xs font-bold">Offer a gentle smaller alternative</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-primary-fixed text-on-primary-fixed">Make it easier</span>
+</div>
+<span class="font-body-base text-on-surface-muted text-[11px] mt-0.5 leading-snug">Scales scope down kindly to preserve steady momentum.</span>
+</div>
+</div>
+<div class="fallback-option cursor-pointer p-3 rounded-xl bg-surface-container-lowest flex items-start gap-2.5 shadow-sm transition-all duration-150 opacity-85 hover:opacity-100" data-checked="false" onclick="selectFallback(this)">
+<div class="radio-indicator w-4 h-4 rounded-full bg-surface-container flex items-center justify-center mt-0.5 shrink-0">
+<span class="w-1.5 h-1.5 bg-transparent rounded-full"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-task text-on-surface text-xs font-bold">Automatically reschedule</span>
+<span class="font-body-base text-on-surface-muted text-[11px] mt-0.5 leading-snug">Shifts block forward to the next available calm window.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation Footer Bar -->
+<div class="mt-6 pt-2 flex items-center gap-3 relative z-10">
+<button class="px-4 py-3.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-nav text-xs font-bold flex items-center justify-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-base">arrow_back</span>
+<span>Back</span>
+</button>
+<button class="flex-1 py-3.5 px-6 rounded-full bg-primary hover:bg-primary-strong text-on-primary font-label-nav text-sm font-bold shadow-md hover:shadow-lg flex items-center justify-center gap-2 transform active:translate-y-0.5 transition-all" type="button">
+<span>Continue to Schedule Setup</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  function toggleCategory(card) {
+    const isSelected = card.getAttribute('data-selected') === 'true';
+    const checkBox = card.querySelector('.check-box');
+    
+    if (isSelected) {
+      card.setAttribute('data-selected', 'false');
+      card.classList.remove('bg-surface-container-low');
+      card.classList.add('bg-surface-container-lowest', 'opacity-80');
+      checkBox.classList.remove('bg-primary', 'text-on-primary');
+      checkBox.classList.add('bg-surface-container', 'text-transparent');
+    } else {
+      card.setAttribute('data-selected', 'true');
+      card.classList.add('bg-surface-container-low');
+      card.classList.remove('bg-surface-container-lowest', 'opacity-80');
+      checkBox.classList.add('bg-primary', 'text-on-primary');
+      checkBox.classList.remove('bg-surface-container', 'text-transparent');
+    }
+  }
+
+  function selectPeakHour(btn) {
+    const buttons = document.querySelectorAll('#peak-hours-group .peak-btn');
+    buttons.forEach(b => {
+      b.classList.remove('bg-surface-raised', 'text-primary', 'font-bold', 'shadow-sm');
+      b.classList.add('text-on-surface-variant', 'font-medium');
+    });
+    btn.classList.add('bg-surface-raised', 'text-primary', 'font-bold', 'shadow-sm');
+    btn.classList.remove('text-on-surface-variant', 'font-medium');
+  }
+
+  function selectFallback(card) {
+    const options = document.querySelectorAll('#task-fallback-group .fallback-option');
+    options.forEach(opt => {
+      opt.setAttribute('data-checked', 'false');
+      opt.classList.remove('bg-surface-raised', 'ring-2', 'ring-primary/20');
+      opt.classList.add('bg-surface-container-lowest', 'opacity-85');
+      const radio = opt.querySelector('.radio-indicator');
+      radio.classList.remove('bg-primary', 'text-on-primary');
+      radio.classList.add('bg-surface-container');
+      radio.querySelector('span').classList.remove('bg-surface-raised');
+      radio.querySelector('span').classList.add('bg-transparent');
+    });
+
+    card.setAttribute('data-checked', 'true');
+    card.classList.add('bg-surface-raised', 'ring-2', 'ring-primary/20');
+    card.classList.remove('bg-surface-container-lowest', 'opacity-85');
+    const radio = card.querySelector('.radio-indicator');
+    radio.classList.add('bg-primary', 'text-on-primary');
+    radio.classList.remove('bg-surface-container');
+    radio.querySelector('span').classList.add('bg-surface-raised');
+    radio.querySelector('span').classList.remove('bg-transparent');
+  }
+</script></main></body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "LifeBalance - Compassionate Student Rhythm & Habit Planner",
+  "description": "A holistic, non-punitive student planner combining study, movement, meals, rest, and guilt-free adaptability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
